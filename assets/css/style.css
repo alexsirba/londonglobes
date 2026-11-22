@@ -184,16 +184,6 @@ html, body {
   text-shadow: 0 2px 12px rgba(0, 0, 0, 0.85);
 }
 
-.lorem-text {
-  font-size: 0.875rem;
-  font-style: italic;
-  color: var(--color-parchment-dim);
-  max-width: 560px;
-  margin: 16px auto 0 auto;
-  line-height: 1.6;
-  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
-}
-
 /* Footer / Minimal Contact */
 .footer-area {
   position: relative;
