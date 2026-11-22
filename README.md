@@ -39,5 +39,5 @@ Open [http://localhost:8000](http://localhost:8000) in your browser.
 
 ## Inquiries
 
-Atelier direct inquiries: [inquiries@londonglobes.com](mailto:inquiries@londonglobes.com)  
+Atelier direct inquiries: [info@londonglobes.com](mailto:info@londonglobes.com)  
 Website: [londonglobes.com](https://londonglobes.com)
