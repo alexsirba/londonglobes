@@ -5,7 +5,7 @@
 
 **London Globes** — Bespoke Terrestrial World Globemakers in London.
 
-Handcrafted using centuries-old traditional methods: hand-applied paper gores, hand-painted finishes, turned timber and brass meridians, and personalized cartography. Alongside bespoke commissions, we curate, restore, and conserve authentic antique & vintage world globes with insured worldwide shipping.
+Handcrafted using centuries-old traditional methods: hand-applied paper gores, hand-painted finishes, turned timber and brass meridians, and personalized cartography. Alongside bespoke commissions, we curate authentic antique & vintage world globes with insured worldwide shipping.
 
 ---
 
